@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Research · Módulo 2 · v5</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVEGACIÓN DE TABS -->
+<nav class="tab-nav">
+  <button class="tab-btn active" data-tab="tab1">
+    <span class="tab-num">01</span>
+    <span class="tab-label">Apertura del caso</span>
+  </button>
+  <button class="tab-btn" data-tab="tab2">
+    <span class="tab-num">02</span>
+    <span class="tab-label">Tomar declaración</span>
+  </button>
+  <button class="tab-btn" data-tab="tab3">
+    <span class="tab-num">03</span>
+    <span class="tab-label">Murder Board</span>
+  </button>
+  <button class="tab-btn" data-tab="tab4">
+    <span class="tab-num">04</span>
+    <span class="tab-label">Cierre del caso</span>
+  </button>
+</nav>
+
+<!-- BORDES DECORATIVOS -->
+<div class="page-border"></div>
+<div class="corner corner-tl">
+  <svg viewBox="0 0 48 48" fill="none">
+    <path d="M8 40 L8 8 L40 8" stroke="#6B4C35" stroke-width="1" fill="none" stroke-dasharray="2 3"/>
+    <circle cx="8" cy="8" r="3" fill="#8B1A1A" opacity="0.5"/>
+    <path d="M14 20 Q24 14 20 8" stroke="#C49A3C" stroke-width="0.5" fill="none" opacity="0.4"/>
+  </svg>
+</div>
+<div class="corner corner-tr">
+  <svg viewBox="0 0 48 48" fill="none">
+    <path d="M8 40 L8 8 L40 8" stroke="#6B4C35" stroke-width="1" fill="none" stroke-dasharray="2 3"/>
+    <circle cx="8" cy="8" r="3" fill="#8B1A1A" opacity="0.5"/>
+    <path d="M14 20 Q24 14 20 8" stroke="#C49A3C" stroke-width="0.5" fill="none" opacity="0.4"/>
+  </svg>
+</div>
+<div class="corner corner-bl">
+  <svg viewBox="0 0 48 48" fill="none">
+    <path d="M8 40 L8 8 L40 8" stroke="#6B4C35" stroke-width="1" fill="none" stroke-dasharray="2 3"/>
+    <circle cx="8" cy="8" r="3" fill="#8B1A1A" opacity="0.5"/>
+    <path d="M14 20 Q24 14 20 8" stroke="#C49A3C" stroke-width="0.5" fill="none" opacity="0.4"/>
+  </svg>
+</div>
+<div class="corner corner-br">
+  <svg viewBox="0 0 48 48" fill="none">
+    <path d="M8 40 L8 8 L40 8" stroke="#6B4C35" stroke-width="1" fill="none" stroke-dasharray="2 3"/>
+    <circle cx="8" cy="8" r="3" fill="#8B1A1A" opacity="0.5"/>
+    <path d="M14 20 Q24 14 20 8" stroke="#C49A3C" stroke-width="0.5" fill="none" opacity="0.4"/>
+  </svg>
+</div>
+
+
+<!-- ══════════════════════════════════════════════
+     TAB 1 — APERTURA DEL CASO (copiado de v4)
+     ══════════════════════════════════════════════ -->
+<div id="tab1" class="tab-content active">
+
+  <div class="header header-text-only">
+    <div class="header-text-col">
+      <div class="header-breadcrumb">
+        Clase 1
+      </div>
+      <h1>Apertura<br><span class="red">del caso</span></h1>
+      <p class="header-body">
+        Antes de entrevistar al usuario real, organizás todo lo que ya sabés —
+        <strong>hechos, hipótesis y preguntas abiertas</strong> —
+        sobre el problema y sobre el usuario. De ahí construís la proto-persona
+        y la pregunta que va a guiar tu entrevista.
+      </p>
+      <div class="header-tagline">
+        Todo lo que sabés es una hipótesis hasta que el campo lo confirme
+      </div>
+    </div>
+  </div>
+
+  <div class="main">
+
+    <!-- ═══ OBJETIVO DE LA ETAPA ═══ -->
+    <div class="tab-objetivo">
+      <div class="tab-objetivo-label">¿Qué logramos en esta etapa?</div>
+      <div class="tab-objetivo-body">
+        Antes de salir al campo necesitás tener dos cosas claras: <strong>qué problema existe</strong> y <strong>quién es el usuario</strong>. Esto determinará la audiencia de tus entrevistas y te permitirá formular la pregunta de investigación para no perder el foco.
+      </div>
+      <div class="tab-objetivo-outputs">
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">01</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">Declaración del problema</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">Una oración que nombra la situación que impide al usuario lograr algo — antes de proponer soluciones.</div>
+          </div>
+        </div>
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">02</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">Proto-persona</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">Una hipótesis de usuario construida con lo que ya sabés — lo que el campo va a confirmar o corregir.</div>
+          </div>
+        </div>
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">03</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">Pregunta de investigación</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">Lo que querés aprender en el campo — la pregunta que guía todas tus entrevistas.</div>
+          </div>
+        </div>
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">04</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">Guía de entrevista</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">Las preguntas abiertas que vas a usar — organizadas para que la conversación fluya hacia lo que necesitás aprender.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ PASO 0: EL PROBLEMA ═══ -->
+    <div class="paso0-section">
+      <div class="sec-head">
+        <div class="sec-num">00</div>
+        <div class="sec-title-block">
+          <div class="sec-title">El <span class="red">problema</span> detrás del emprendimiento</div>
+          <div class="sec-desc">Primero declaramos qué problema existe — antes de hablar del usuario</div>
+        </div>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="paso0-card">
+        <div class="paso0-top">
+          <div class="paso0-formula-label">Escribí esta oración en tu FigJam:</div>
+          <div class="paso0-formula">
+            "El problema que <span class="slot-fill">[plataforma / servicio]</span> intenta resolver
+            es que <span class="slot-fill">[situación o contexto]</span> hace que
+            <span class="slot-fill">[usuario]</span> no pueda
+            <span class="slot-fill">[necesidad o acción clave]</span>."
+          </div>
+        </div>
+        <div class="paso0-guide">
+          <div class="paso0-guide-title">¿De dónde sale esta información?</div>
+          <div class="paso0-guide-items">
+            <div class="paso0-guide-item">
+              <span class="guide-marker">→</span>
+              <span>De la entrevista con el referente: preguntá <em>"¿qué problema resuelve esto?"</em> o <em>"¿por qué existe este producto?"</em></span>
+            </div>
+            <div class="paso0-guide-item">
+              <span class="guide-marker">→</span>
+              <span>Del sitio web, app stores o redes sociales: buscá la sección "¿quiénes somos?" o descripción del servicio.</span>
+            </div>
+            <div class="paso0-guide-item">
+              <span class="guide-marker">→</span>
+              <span>Si el referente pertenece a la organización, ya sabe la respuesta — es la primera pregunta que hacés.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DIVISOR -->
+    <div class="section-divider">
+      <div class="div-thread"></div>
+      <div class="div-ornament">
+        <div class="div-diamond-sm"></div><div class="div-diamond"></div><div class="div-diamond-sm"></div>
+      </div>
+      <div class="div-thread"></div>
+    </div>
+
+    <!-- ═══ SECCIÓN 1: BOARD ═══ -->
+    <div class="board-section">
+      <div class="sec-head">
+        <div class="sec-num">01</div>
+        <div class="sec-title-block">
+          <div class="sec-title">Hechos confirmados vs <span class="red">hipótesis</span></div>
+          <div class="sec-desc">Es importante no dar todo por sabido. ¿Es todo lo que tenemos realmente un hecho comprobable?</div>
+        </div>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="matrix-wrap">
+        <div class="matrix-grid">
+
+          <div class="matrix-corner"><span class="matrix-corner-text">board</span></div>
+
+          <div class="matrix-col-header col-p">
+            <div class="col-h-top">
+              <div class="zone-pin pin-gold"></div>
+              <div class="col-h-title">Problema</div>
+            </div>
+            <div class="col-h-dest">→ pregunta de investigación</div>
+          </div>
+
+          <div class="matrix-col-header col-u">
+            <div class="col-h-top">
+              <div class="zone-pin pin-red"></div>
+              <div class="col-h-title">Usuario</div>
+            </div>
+            <div class="col-h-dest">→ proto-persona + pregunta de investigación</div>
+          </div>
+
+          <!-- HECHOS -->
+          <div class="matrix-row-header row-hechos">
+            <div class="row-h-inner">
+              <div class="row-h-dot dot-gold"></div>
+              <div>
+                <div class="row-h-title">Hechos</div>
+                <div class="row-h-sub">Lo confirmado</div>
+              </div>
+            </div>
+          </div>
+          <div class="matrix-cell cell-hechos">
+            <div class="cell-instr">¿Qué sabés del problema con certeza? Frecuencia, contexto, magnitud — datos que el referente confirmó o encontraste en desk research.</div>
+          </div>
+          <div class="matrix-cell cell-hechos">
+            <div class="cell-instr">¿Qué sabés del usuario con certeza? Edad, ocupación, contexto, acceso a tecnología — datos verificables del referente o desk research.</div>
+          </div>
+
+          <!-- HIPÓTESIS -->
+          <div class="matrix-row-header row-hip">
+            <div class="row-h-inner">
+              <div class="row-h-dot dot-red"></div>
+              <div>
+                <div class="row-h-title">Hipótesis</div>
+                <div class="row-h-sub">Lo que suponés</div>
+              </div>
+            </div>
+          </div>
+          <div class="matrix-cell cell-hip">
+            <div class="cell-instr">¿Qué suponés que causa o agrava el problema? ¿Por qué creés que esa brecha existe? Empezá con "puede que…" o "probablemente…"</div>
+          </div>
+          <div class="matrix-cell cell-hip">
+            <div class="cell-instr">¿Qué suponés sobre sus motivaciones, barreras o comportamientos? Sin confirmar todavía — lo que el campo va a poner a prueba.</div>
+          </div>
+
+          <!-- NO SÉ -->
+          <div class="matrix-row-header row-nose">
+            <div class="row-h-inner">
+              <div class="row-h-dot dot-sepia"></div>
+              <div>
+                <div class="row-h-title">No sé</div>
+                <div class="row-h-sub">Lo que falta</div>
+              </div>
+            </div>
+          </div>
+          <div class="matrix-cell cell-nose">
+            <div class="cell-instr">¿Qué del problema no entendés aún? ¿Cuándo ocurre exactamente, con qué frecuencia, por qué persiste? Estas preguntas definen qué investigar.</div>
+          </div>
+          <div class="matrix-cell cell-nose">
+            <div class="cell-instr">¿Qué del usuario no sabés aún? Estas preguntas van directo a tu guía de entrevista — son lo que el campo tiene que responder.</div>
+          </div>
+
+        </div>
+
+        <div class="sticky-legend">
+          <div class="legend-title">Colores en FigJam</div>
+          <div class="legend-item"><div class="legend-swatch ls-fact"></div>Hechos — verde</div>
+          <div class="legend-item"><div class="legend-swatch ls-hyp"></div>Hipótesis — rojo</div>
+          <div class="legend-item"><div class="legend-swatch ls-quest"></div>No sé — gris</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DIVISOR -->
+    <div class="section-divider">
+      <div class="div-thread"></div>
+      <div class="div-ornament">
+        <div class="div-diamond-sm"></div><div class="div-diamond"></div><div class="div-diamond-sm"></div>
+      </div>
+      <div class="div-thread"></div>
+    </div>
+
+    <!-- ═══ SECCIÓN 2: PROTO-PERSONA ═══ -->
+    <div class="persona-section">
+      <div class="sec-head">
+        <div class="sec-num">02</div>
+        <div class="sec-title-block">
+          <div class="sec-title">La <span class="red">proto-persona</span></div>
+          <div class="sec-desc">Una hipótesis sobre el usuario — se construye desde la columna Usuario del paso 01, se valida luego de las entrevistas.</div>
+        </div>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="persona-card">
+
+        <!-- Fila superior: avatar + demografía + frase -->
+        <div class="persona-top">
+
+          <div class="persona-avatar-block">
+            <div class="avatar-circle">
+              <svg viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="14" r="8" stroke="#2A1F14" stroke-width="1.5"/>
+                <path d="M6 36 C6 28 34 28 34 36" stroke="#2A1F14" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <div class="avatar-label">Nombre ficticio</div>
+            <div class="avatar-note">Un nombre real que<br>humanice al perfil</div>
+          </div>
+
+          <div class="persona-field-block">
+            <div class="pf-label">Datos demográficos</div>
+            <div class="proto-demo-strip">
+              <div class="proto-demo-item">
+                <div class="proto-demo-key">Edad</div>
+                <div class="proto-demo-val guide-text">Rango aproximado</div>
+              </div>
+              <div class="proto-demo-item">
+                <div class="proto-demo-key">Ocupación</div>
+                <div class="proto-demo-val guide-text">Rol o actividad</div>
+              </div>
+              <div class="proto-demo-item">
+                <div class="proto-demo-key">Ubicación</div>
+                <div class="proto-demo-val guide-text">Ciudad / zona</div>
+              </div>
+              <div class="proto-demo-item">
+                <div class="proto-demo-key">Dispositivo</div>
+                <div class="proto-demo-val guide-text">Cómo accede</div>
+              </div>
+              <div class="proto-demo-item">
+                <div class="proto-demo-key">Frecuencia</div>
+                <div class="proto-demo-val guide-text">Regularidad de uso</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="persona-field-block">
+            <div class="pf-label">Frase que lo representa</div>
+            <div class="pf-field guide-text" style="min-height:64px; font-size:14px;">Una sola oración en primera persona que capture su situación — no la solución, el problema.</div>
+            <div class="pf-label" style="margin-top:14px;">Contexto</div>
+            <div class="pf-field guide-text">Describí su día a día en relación al problema — dónde ocurre, qué tan central es en su vida.</div>
+          </div>
+
+        </div>
+
+        <!-- Fila media: motivaciones / frustraciones / comportamientos -->
+        <div class="persona-bottom">
+          <div class="pb-col">
+            <div class="pb-col-header">Motivaciones</div>
+            <div class="pb-col-sub">¿Qué quiere lograr? ¿Qué lo mueve?</div>
+            <div class="bullet-field"><div class="bullet-pin bp-gold"></div><div class="bullet-text guide-text">Su objetivo principal con este servicio</div></div>
+            <div class="bullet-field"><div class="bullet-pin bp-gold"></div><div class="bullet-text guide-text">Qué lo impulsa a buscar una solución</div></div>
+            <div class="bullet-field"><div class="bullet-pin bp-gold"></div><div class="bullet-text guide-text">Qué resultado espera obtener</div></div>
+          </div>
+          <div class="pb-col">
+            <div class="pb-col-header">Frustraciones</div>
+            <div class="pb-col-sub">¿Qué le dificulta llegar a eso?</div>
+            <div class="bullet-field"><div class="bullet-pin bp-red"></div><div class="bullet-text guide-text">Principal barrera que encuentra hoy</div></div>
+            <div class="bullet-field"><div class="bullet-pin bp-red"></div><div class="bullet-text guide-text">Qué le cuesta o le genera fricción</div></div>
+            <div class="bullet-field"><div class="bullet-pin bp-red"></div><div class="bullet-text guide-text">Qué falla en las soluciones actuales</div></div>
+          </div>
+          <div class="pb-col">
+            <div class="pb-col-header">Comportamientos</div>
+            <div class="pb-col-sub">¿Qué hace hoy para resolver el problema?</div>
+            <div class="bullet-field"><div class="bullet-pin bp-sepia"></div><div class="bullet-text guide-text">Cómo resuelve el problema actualmente</div></div>
+            <div class="bullet-field"><div class="bullet-pin bp-sepia"></div><div class="bullet-text guide-text">Qué alternativas o workarounds usa</div></div>
+            <div class="bullet-field"><div class="bullet-pin bp-sepia"></div><div class="bullet-text guide-text">Con qué frecuencia y en qué contexto</div></div>
+          </div>
+        </div>
+
+        <!-- Fila inferior: JTBD hipótesis -->
+        <div class="persona-jtbd-hyp">
+          <div class="jtbd-hyp-label">
+            <span class="jtbd-hyp-tag">HIPÓTESIS</span>
+            Job to be Done
+            <span class="jtbd-hyp-note">— a confirmar en el campo</span>
+          </div>
+          <div class="jtbd-hyp-formula">
+            "Cuando <span class="jtbd-slot-field"><span class="jtbd-slot-placeholder guide-text">situación o contexto que dispara la necesidad</span></span>,
+            quiero <span class="jtbd-slot-field"><span class="jtbd-slot-placeholder guide-text">qué intenta lograr — la necesidad de fondo</span></span>,
+            para poder <span class="jtbd-slot-field"><span class="jtbd-slot-placeholder guide-text">transformación o beneficio que busca</span></span>."
+          </div>
+          <div class="jtbd-hyp-note-bottom">Esta hipótesis guía las preguntas de la entrevista — el campo la va a confirmar, corregir o reemplazar. <em>La fórmula "Cuando / quiero / para poder" es el formato Job Stories (Adams, Intercom 2013), una operacionalización práctica de la teoría Jobs to be Done (Christensen/Moesta).</em></div>
+        </div>
+
+      </div>
+      <div class="persona-fuente">
+        <span class="persona-fuente-key">Fuente de este perfil —</span>
+        <span class="guide-text">Desk research / entrevista con el referente / combinación de ambos</span>
+      </div>
+    </div>
+
+    <!-- DIVISOR -->
+    <div class="section-divider">
+      <div class="div-thread"></div>
+      <div class="div-ornament">
+        <div class="div-diamond-sm"></div><div class="div-diamond"></div><div class="div-diamond-sm"></div>
+      </div>
+      <div class="div-thread"></div>
+    </div>
+
+    <!-- ═══ SECCIÓN 3: PREGUNTA DE INVESTIGACION ═══ -->
+    <div class="pregunta-section">
+      <div class="sec-head">
+        <div class="sec-num">03</div>
+        <div class="sec-title-block">
+          <div class="sec-title">La <span class="red">pregunta</span> de investigación</div>
+          <div class="sec-desc">Cruza la columna Problema + la columna Usuario del board en una sola oración</div>
+        </div>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="pregunta-card">
+        <div class="pregunta-top">
+          <div class="pregunta-eyebrow">
+            <div class="p-ey-line"></div>
+            <div class="p-ey-text">De la matriz completa a una sola pregunta</div>
+          </div>
+          <div class="pregunta-title">La fórmula</div>
+          <div class="pregunta-desc">
+            La pregunta no responde el problema — lo define con precisión.
+            Combina quién es el usuario, qué problema enfrenta y en qué contexto ocurre.
+          </div>
+        </div>
+        <div class="formula-area">
+          <div class="formula-blocks">
+            <div class="f-block f-block-p">
+              <div class="f-tag f-tag-p">Problema / necesidad</div>
+              <div class="f-from">→ columna Problema del board</div>
+              <div class="f-placeholder">¿Qué le pasa o qué necesita lograr? Usá una hipótesis de la columna Problema.</div>
+            </div>
+            <div class="f-plus">+</div>
+            <div class="f-block f-block-u">
+              <div class="f-tag f-tag-u">Usuario</div>
+              <div class="f-from">→ columna Usuario + proto-persona</div>
+              <div class="f-placeholder">¿Quién es? Describilo en una o dos palabras clave de tu proto-persona.</div>
+            </div>
+            <div class="f-plus">+</div>
+            <div class="f-block f-block-c">
+              <div class="f-tag f-tag-c">Contexto</div>
+              <div class="f-from">→ fila "No sé" del board</div>
+              <div class="f-placeholder">¿En qué situación puntual ocurre? La fila "No sé" te dice cuándo y dónde investigar.</div>
+            </div>
+          </div>
+          <div class="converge">
+            <div class="converge-line"></div>
+            <div class="converge-arrow"></div>
+          </div>
+          <div class="result-block">
+            <div class="result-formula">
+              "¿Cómo <span class="slot">[usuario]</span> enfrenta <span class="slot">[problema o necesidad]</span> cuando <span class="slot">[contexto / situación específica]</span>?"
+            </div>
+            <div class="result-example">
+              <div class="result-ex-label">Ejemplo</div>
+              <div class="result-ex-text">
+                "¿Cómo <em>adultos jóvenes</em> enfrentan <em>la decisión de donar por primera vez</em> cuando <em>encuentran una causa en redes sociales</em>?"
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="next-step">
+        <div class="next-icon">
+          <svg viewBox="0 0 20 20" fill="none">
+            <path d="M10 2 L10 14 M10 14 L6 10 M10 14 L14 10" stroke="#F2EBDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 17 L16 17" stroke="#F2EBDA" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="next-content">
+          <h3>¿Y ahora qué?</h3>
+          <p>
+            Esta pregunta guía tu entrevista con el usuario real.
+            <strong>En Clase 2 traés evidencia del campo y la contrastás contra todo lo que armaste acá.</strong>
+            Lo que confirmaste, lo que estaba mal, y lo que no te esperabas — eso es el murder board.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /main -->
+
+  <div class="footer">
+    <div class="footer-left">Diplomatura UX/UI · FAD UNCuyo · Módulo 2</div>
+  </div>
+
+</div><!-- /tab1 -->
+
+
+<!-- ══════════════════════════════════════════════
+     TAB 2 — TOMAR DECLARACIÓN (Clase 2)
+     ══════════════════════════════════════════════ -->
+<div id="tab2" class="tab-content">
+
+  <div class="header header-text-only">
+    <div class="header-text-col">
+      <div class="header-breadcrumb">Clase 2</div>
+      <h1>Toma de <br><span class="red">declaraciones</span></h1>
+      <p class="header-body">
+        El testigo sabe cosas que vos no. Tu trabajo no es convencerlo ni guiarlo — es crear las condiciones para que hable sin filtros. La guía de entrevista es el instrumento, no el guión.
+      </p>
+      <div class="header-tagline">El testigo sabe cosas que vos no</div>
+    </div>
+  </div>
+
+  <div class="main">
+
+    <!-- ═══ OBJETIVO DE LA ETAPA ═══ -->
+    <div class="tab-objetivo">
+      <div class="tab-objetivo-label">¿Qué logramos en esta etapa?</div>
+      <div class="tab-objetivo-body">
+        Salís al campo con una guía de preguntas construida desde tu pregunta de investigación. El objetivo no es confirmar lo que ya pensás — es escuchar lo que el usuario tiene para decir, incluso lo que no esperabas.
+      </div>
+      <div class="tab-objetivo-outputs">
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">01</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">Guía de entrevista</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">Preguntas organizadas por tema, con balance entre abiertas y cerradas.</div>
+          </div>
+        </div>
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">02</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">5 declaraciones</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">Como mínimo cinco entrevistas — cada una alimenta el murder board a realizar en Clase 3.</div>
+          </div>
+        </div>
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">03</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">Evidencia en bruto</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">Lo que dijeron, lo que hicieron, lo que te sorprendió — sin procesar todavía.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ SECCIÓN 01: LAS PREGUNTAS DE LA ENTREVISTA ═══ -->
+    <div class="entrevista-section">
+      <div class="sec-head">
+        <div class="sec-num">01</div>
+        <div class="sec-title-block">
+          <div class="sec-title">La <span class="red">guía</span> de la entrevista</div>
+          <div class="sec-desc">Las preguntas se formulan en base a la pregunta de investigación</div>
+        </div>
+        <div class="sec-line"></div>
+      </div>
+
+      <!-- Explicación conceptual -->
+      <div class="ev-concept">
+        <div class="ev-concept-text">
+          <p>Tu pregunta de investigación tiene varias dimensiones. Cada dimensión es un <strong>tema</strong> — una faceta del problema que necesitás entender. De cada tema salen las preguntas concretas que le vas a hacer al usuario.</p>
+          <p>Por cada tema, preguntate <em>¿cómo le pregunto esto sin inducir la respuesta?</em> Hacé brainstorming de preguntas y después verificá el balance.</p>
+        </div>
+        <div class="ev-concept-steps">
+          <div class="ev-step"><span class="ev-step-num">1</span><span>Identificar los temas que cubre tu pregunta de investigación</span></div>
+          <div class="ev-step"><span class="ev-step-num">2</span><span>Por cada tema: brainstorming de preguntas sin bias</span></div>
+          <div class="ev-step"><span class="ev-step-num">3</span><span>Verificar el balance entre preguntas abiertas y cerradas</span></div>
+        </div>
+      </div>
+
+      <!-- Tabla: Tema → Preguntas → Balance -->
+      <div class="ev-table">
+
+        <!-- Header -->
+        <div class="ev-table-head">
+          <div class="ev-th ev-th-tema">Tema</div>
+          <div class="ev-th ev-th-preguntas">Preguntas de brainstorming</div>
+          <div class="ev-th ev-th-balance">Balance</div>
+        </div>
+
+        <!-- Fila 1 -->
+        <div class="ev-row">
+          <div class="ev-td ev-td-tema">
+            <div class="ev-tema-num">T1</div>
+            <div class="ev-tema-desc guide-text">¿Qué aspecto de tu pregunta de investigación querés explorar acá?</div>
+          </div>
+          <div class="ev-td ev-td-preguntas">
+            <div class="ev-pregunta-item">
+              <span class="ev-pq-tag ev-pq-open">Abierta</span>
+              <span class="ev-pq-text guide-text">Ej: "Contame cómo fue la última vez que…"</span>
+            </div>
+            <div class="ev-pregunta-item">
+              <span class="ev-pq-tag ev-pq-open">Abierta</span>
+              <span class="ev-pq-text guide-text">Ej: "¿Qué sentiste cuando…?"</span>
+            </div>
+            <div class="ev-pregunta-item">
+              <span class="ev-pq-tag ev-pq-closed">Cerrada</span>
+              <span class="ev-pq-text guide-text">Ej: "¿Esto ocurre seguido?"</span>
+            </div>
+          </div>
+          <div class="ev-td ev-td-balance">
+            <div class="ev-balance-bar">
+              <div class="ev-bal-open" style="width:66%">2 abiertas</div>
+              <div class="ev-bal-closed" style="width:34%">1 cerrada</div>
+            </div>
+            <div class="ev-balance-note guide-text">Apuntá a que la mayoría sean abiertas. Las cerradas solo para confirmar datos concretos.</div>
+          </div>
+        </div>
+
+        <!-- Fila 2 -->
+        <div class="ev-row">
+          <div class="ev-td ev-td-tema">
+            <div class="ev-tema-num">T2</div>
+            <div class="ev-tema-desc guide-text">¿Qué aspecto de tu pregunta de investigación querés explorar acá?</div>
+          </div>
+          <div class="ev-td ev-td-preguntas">
+            <div class="ev-pregunta-item">
+              <span class="ev-pq-tag ev-pq-open">Abierta</span>
+              <span class="ev-pq-text guide-text">Escribí una pregunta que invite al usuario a narrar su experiencia</span>
+            </div>
+            <div class="ev-pregunta-item ev-pq-add">
+              <span class="ev-pq-add-text">+ agregar pregunta</span>
+            </div>
+          </div>
+          <div class="ev-td ev-td-balance">
+            <div class="ev-balance-bar">
+              <div class="ev-bal-open" style="width:100%">pendiente</div>
+            </div>
+            <div class="ev-balance-note guide-text">Revisá antes de la entrevista</div>
+          </div>
+        </div>
+
+        <!-- Fila 3 -->
+        <div class="ev-row">
+          <div class="ev-td ev-td-tema">
+            <div class="ev-tema-num">T3</div>
+            <div class="ev-tema-desc guide-text">¿Qué aspecto de tu pregunta de investigación querés explorar acá?</div>
+          </div>
+          <div class="ev-td ev-td-preguntas">
+            <div class="ev-pregunta-item ev-pq-add">
+              <span class="ev-pq-add-text">+ agregar pregunta</span>
+            </div>
+          </div>
+          <div class="ev-td ev-td-balance">
+            <div class="ev-balance-bar">
+              <div class="ev-bal-open" style="width:100%">pendiente</div>
+            </div>
+            <div class="ev-balance-note guide-text">Revisá antes de la entrevista</div>
+          </div>
+        </div>
+
+        <!-- Footer: check de balance global -->
+        <div class="ev-table-foot">
+          <div class="ev-foot-label">Check de balance global</div>
+          <div class="ev-foot-checks">
+            <div class="ev-check">
+              <div class="ev-check-icon ev-check-ok">✓</div>
+              <span>Mayoría de preguntas son abiertas — el usuario puede extenderse</span>
+            </div>
+            <div class="ev-check">
+              <div class="ev-check-icon ev-check-warn">!</div>
+              <span>Las cerradas son para confirmar datos, no para limitar la respuesta</span>
+            </div>
+            <div class="ev-check">
+              <div class="ev-check-icon ev-check-ok">✓</div>
+              <span>Ninguna pregunta sugiere la respuesta (¿no te pareció difícil que…?)</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /ev-table -->
+    </div><!-- /entrevista-section -->
+
+  </div><!-- /main -->
+
+  <div class="footer">
+    <div class="footer-left">Diplomatura UX/UI · FAD UNCuyo · Módulo 2</div>
+  </div>
+
+</div><!-- /tab2 -->
+
+
+<!-- ══════════════════════════════════════════════
+     TAB 3 — MURDER BOARD (Clases 3 y 4)
+     ══════════════════════════════════════════════ -->
+<div id="tab3" class="tab-content">
+
+  <div class="header header-text-only">
+    <div class="header-text-col">
+      <div class="header-breadcrumb">
+        Clase 3 <span class="bc-sep">·</span> Clase 4
+      </div>
+      <h1>Murder <span class="red">Board</span></h1>
+      <p class="header-body">
+        El board es un <strong>documento vivo</strong>. Lo actualizás después de cada entrevista — no es el registro de una sesión, es la acumulación de evidencia de todas.
+      </p>
+      <div class="header-tagline">Every thread leads to a pattern</div>
+    </div>
+  </div>
+
+  <div class="main">
+
+    <!-- ═══ OBJETIVO DE LA ETAPA ═══ -->
+    <div class="tab-objetivo">
+      <div class="tab-objetivo-label">¿Qué logramos en esta etapa?</div>
+      <div class="tab-objetivo-body">
+        Volvés del campo con evidencia en bruto. Acá la organizás, la cruzás entre entrevistas y empezás a ver lo que no era visible cuando hablabas con cada usuario por separado.
+      </div>
+      <div class="tab-objetivo-outputs">
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">01</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">Board de evidencia</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">Lo que dijeron, hicieron y te sorprendió — organizado por entrevista.</div>
+          </div>
+        </div>
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">02</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">Patrones emergentes</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">Lo que se repite entre usuarios — frecuencia, tipo y peso de cada patrón.</div>
+          </div>
+        </div>
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">03</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">El hilo rojo</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">El patrón que conecta a todos — lo que responde (o reformula) la pregunta de investigación.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ SECCIÓN 01: LA EVIDENCIA ═══ -->
+    <div class="board-section">
+      <div class="sec-head">
+        <div class="sec-num">01</div>
+        <div class="sec-title-block">
+          <div class="sec-title">La <span class="red">evidencia</span></div>
+          <div class="sec-desc">Agregá lo que encontraste en cada entrevista. Con el tiempo, los patrones empiezan a aparecer solos.</div>
+        </div>
+        <div class="sec-line"></div>
+      </div>
+
+      <!-- Evidence grid: filas = entrevistas, columnas = tipos de evidencia -->
+      <div class="ev-grid">
+        <!-- Header de columnas -->
+        <div class="ev-grid-header">
+          <div class="ev-grid-corner">Entrevista</div>
+          <div class="ev-grid-col-head">
+            <div class="ev-grid-col-pin pin-red"></div>
+            <div>
+              <div class="ev-grid-col-title">Lo que dijo</div>
+              <div class="ev-grid-col-sub">Citas textuales — sin parafrasear</div>
+            </div>
+          </div>
+          <div class="ev-grid-col-head">
+            <div class="ev-grid-col-pin pin-gold"></div>
+            <div>
+              <div class="ev-grid-col-title">Lo que hizo o mostró</div>
+              <div class="ev-grid-col-sub">Comportamientos observados</div>
+            </div>
+          </div>
+          <div class="ev-grid-col-head">
+            <div class="ev-grid-col-pin pin-sepia"></div>
+            <div>
+              <div class="ev-grid-col-title">Lo que sorprendió</div>
+              <div class="ev-grid-col-sub">Lo inesperado — puede ser lo más valioso</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fila E1 -->
+        <div class="ev-grid-row">
+          <div class="ev-grid-row-label">
+            <div class="ev-grid-entrevista-num">E1</div>
+            <div class="ev-grid-entrevista-date guide-text">fecha</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-dijo">
+            <div class="ev-grid-cell-instr guide-text">"Anotá una cita textual entre comillas. Priorizá frases que se repitieron o te sorprendieron."</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-hizo">
+            <div class="ev-grid-cell-instr guide-text">¿Qué hizo mientras hablaba? ¿Dónde estaba? ¿Qué mostró o usó?</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-sorprendio">
+            <div class="ev-grid-cell-instr guide-text">¿Qué no esperabas? Puede ser lo más importante de esta entrevista.</div>
+          </div>
+        </div>
+
+        <!-- Fila E2 -->
+        <div class="ev-grid-row">
+          <div class="ev-grid-row-label">
+            <div class="ev-grid-entrevista-num">E2</div>
+            <div class="ev-grid-entrevista-date guide-text">fecha</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-dijo">
+            <div class="ev-grid-cell-instr guide-text">"Cita textual de la segunda entrevista."</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-hizo">
+            <div class="ev-grid-cell-instr guide-text">Comportamiento observado en E2.</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-sorprendio">
+            <div class="ev-grid-cell-instr guide-text">¿Qué surgió que no estaba en tus hipótesis?</div>
+          </div>
+        </div>
+
+        <!-- Fila E3 -->
+        <div class="ev-grid-row">
+          <div class="ev-grid-row-label">
+            <div class="ev-grid-entrevista-num">E3</div>
+            <div class="ev-grid-entrevista-date guide-text">fecha</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-dijo">
+            <div class="ev-grid-cell-instr guide-text">"Cita textual de la tercera entrevista."</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-hizo">
+            <div class="ev-grid-cell-instr guide-text">Comportamiento observado en E3.</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-sorprendio">
+            <div class="ev-grid-cell-instr guide-text">¿Empieza a aparecer algún patrón o contradicción con E1–E2?</div>
+          </div>
+        </div>
+
+        <!-- Fila E4 -->
+        <div class="ev-grid-row">
+          <div class="ev-grid-row-label">
+            <div class="ev-grid-entrevista-num">E4</div>
+            <div class="ev-grid-entrevista-date guide-text">fecha</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-dijo">
+            <div class="ev-grid-cell-instr guide-text">"Cita textual de la cuarta entrevista."</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-hizo">
+            <div class="ev-grid-cell-instr guide-text">Comportamiento observado en E4.</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-sorprendio">
+            <div class="ev-grid-cell-instr guide-text">¿Qué confirma o rompe lo que venías viendo?</div>
+          </div>
+        </div>
+
+        <!-- Fila E5 -->
+        <div class="ev-grid-row">
+          <div class="ev-grid-row-label">
+            <div class="ev-grid-entrevista-num">E5</div>
+            <div class="ev-grid-entrevista-date guide-text">fecha</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-dijo">
+            <div class="ev-grid-cell-instr guide-text">"Cita textual de la quinta entrevista."</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-hizo">
+            <div class="ev-grid-cell-instr guide-text">Comportamiento observado en E5.</div>
+          </div>
+          <div class="ev-grid-cell ev-grid-cell-sorprendio">
+            <div class="ev-grid-cell-instr guide-text">¿Cerrá el campo con esta? ¿Qué dejó abierto?</div>
+          </div>
+        </div>
+
+        <!-- Nota al pie -->
+        <div class="ev-grid-footer">
+          <div class="ev-grid-footer-icon">→</div>
+          <div class="ev-grid-footer-text">Completá fila por fila después de cada entrevista. No interpretes todavía — registrá.</div>
+        </div>
+      </div><!-- /ev-grid -->
+    </div><!-- /board-section -->
+
+    <!-- DIVISOR -->
+    <div class="section-divider">
+      <div class="div-thread"></div>
+      <div class="div-ornament">
+        <div class="div-diamond-sm"></div><div class="div-diamond"></div><div class="div-diamond-sm"></div>
+      </div>
+      <div class="div-thread"></div>
+    </div>
+
+    <!-- ═══ SECCIÓN 02: PATRONES EMERGENTES ═══ -->
+    <div class="board-section">
+      <div class="sec-head">
+        <div class="sec-num">02</div>
+        <div class="sec-title-block">
+          <div class="sec-title">Patrones <span class="red">emergentes</span></div>
+          <div class="sec-desc">Lo que se repite deja de ser anécdota. Puede ser un comportamiento, una emoción, una fricción, un modelo mental o un job a resolver.</div>
+        </div>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="pat-table">
+        <div class="pat-table-head">
+          <div class="pat-th pat-th-patron">Patrón observado</div>
+          <div class="pat-th pat-th-tipo">Tipo</div>
+          <div class="pat-th pat-th-freq">Frecuencia</div>
+        </div>
+        <div class="pat-row">
+          <div class="pat-td pat-td-patron"><div class="pat-patron-text guide-text">Ej: Hacen capturas de pantalla para guardar información que saben que van a necesitar</div></div>
+          <div class="pat-td pat-td-tipo"><div class="pat-tipo-tag pat-tipo-comp">comportamiento</div></div>
+          <div class="pat-td pat-td-freq">
+            <div class="pat-dots">
+              <span class="pat-dot pat-dot-filled"></span><span class="pat-dot pat-dot-filled"></span><span class="pat-dot pat-dot-filled"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span>
+            </div>
+            <div class="pat-freq-label guide-text">3 de 5</div>
+          </div>
+        </div>
+        <div class="pat-row pat-row-empty">
+          <div class="pat-td pat-td-patron"><div class="pat-patron-text guide-text">Nombrá el patrón en una frase corta</div></div>
+          <div class="pat-td pat-td-tipo"><div class="pat-tipo-selector guide-text">comportamiento · emoción · fricción · modelo mental · job</div></div>
+          <div class="pat-td pat-td-freq">
+            <div class="pat-dots">
+              <span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span>
+            </div>
+            <div class="pat-freq-label guide-text">— de 5</div>
+          </div>
+        </div>
+        <div class="pat-row pat-row-empty">
+          <div class="pat-td pat-td-patron"><div class="pat-patron-text guide-text">Nombrá el patrón en una frase corta</div></div>
+          <div class="pat-td pat-td-tipo"><div class="pat-tipo-selector guide-text">comportamiento · emoción · fricción · modelo mental · job</div></div>
+          <div class="pat-td pat-td-freq">
+            <div class="pat-dots">
+              <span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span>
+            </div>
+            <div class="pat-freq-label guide-text">— de 5</div>
+          </div>
+        </div>
+        <div class="pat-row pat-row-empty">
+          <div class="pat-td pat-td-patron"><div class="pat-patron-text guide-text">Nombrá el patrón en una frase corta</div></div>
+          <div class="pat-td pat-td-tipo"><div class="pat-tipo-selector guide-text">comportamiento · emoción · fricción · modelo mental · job</div></div>
+          <div class="pat-td pat-td-freq">
+            <div class="pat-dots">
+              <span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span>
+            </div>
+            <div class="pat-freq-label guide-text">— de 5</div>
+          </div>
+        </div>
+        <div class="pat-row pat-row-empty">
+          <div class="pat-td pat-td-patron"><div class="pat-patron-text guide-text">Nombrá el patrón en una frase corta</div></div>
+          <div class="pat-td pat-td-tipo"><div class="pat-tipo-selector guide-text">comportamiento · emoción · fricción · modelo mental · job</div></div>
+          <div class="pat-td pat-td-freq">
+            <div class="pat-dots">
+              <span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span><span class="pat-dot pat-dot-empty"></span>
+            </div>
+            <div class="pat-freq-label guide-text">— de 5</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Callout JTBD -->
+      <div class="pat-jtbd-callout">
+        <div class="pat-jtbd-callout-left">
+          <div class="pat-jtbd-callout-label">Para patrones de tipo <strong>job</strong></div>
+          <div class="pat-jtbd-callout-hint">Formulá el Job Story a partir del patrón que encontraste</div>
+        </div>
+        <div class="pat-jtbd-callout-formula">
+          <div class="jtbd-formula-v5">"Cuando <span class="jtbd-slot-field"><span class="jtbd-slot-placeholder guide-text">situación</span></span>, quiero <span class="jtbd-slot-field"><span class="jtbd-slot-placeholder guide-text">acción</span></span>, para poder <span class="jtbd-slot-field"><span class="jtbd-slot-placeholder guide-text">resultado</span></span>."</div>
+          <div class="pat-jtbd-attr">Job Stories (Adams, Intercom 2013) · Jobs to be Done (Christensen/Moesta)</div>
+        </div>
+      </div>
+
+    </div><!-- /board-section -->
+
+    <!-- DIVISOR -->
+    <div class="section-divider">
+      <div class="div-thread"></div>
+      <div class="div-ornament">
+        <div class="div-diamond-sm"></div><div class="div-diamond"></div><div class="div-diamond-sm"></div>
+      </div>
+      <div class="div-thread"></div>
+    </div>
+
+    <!-- ═══ SECCIÓN 03: EL HILO ROJO ═══ -->
+    <div class="board-section">
+      <div class="sec-head">
+        <div class="sec-num">03</div>
+        <div class="sec-title-block">
+          <div class="sec-title">El <span class="red">hilo rojo</span></div>
+          <div class="sec-desc">El patrón que aparece en todos los usuarios, sin excepción — es lo que responde la pregunta de investigación.</div>
+        </div>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="hilo-tipos-intro">
+        Mirá todos los patrones que encontraste. ¿Hay algo que atraviesa a <strong>todos los usuarios</strong>, sin importar sus diferencias? Eso es el hilo rojo — no un comportamiento aislado, sino lo que los conecta a todos.
+      </div>
+
+      <div class="hilo-universal-card">
+        <div class="hilo-univ-col">
+          <div class="hilo-univ-col-title">¿Qué comparten todos sin excepción?</div>
+          <div class="hilo-guide-text">Un comportamiento, una emoción, una fricción o una necesidad que apareció en todas las entrevistas. Prestá atención especial a lo que surgió espontáneamente. ¿Hay algo que conecta a todos los usuarios, más allá de sus diferencias?</div>
+          <div class="hilo-guide-field guide-text" style="margin-top:14px; border:1px solid var(--grey-100); padding:12px 14px; min-height:80px;">Describí el patrón que conecta a todos los usuarios...</div>
+        </div>
+        <div class="hilo-univ-arrow-col">
+          <div class="hilo-univ-arrow">→</div>
+        </div>
+        <div class="hilo-univ-col">
+          <div class="hilo-univ-col-title">¿Qué dice sobre la pregunta de investigación?</div>
+          <div class="hilo-guide-text">Volvé a la pregunta que formulaste en Clase 1. ¿Este hilo la responde, la matiza, o la reformula? No busques una respuesta perfecta — buscá qué aprendiste que antes no sabías.</div>
+          <div class="hilo-guide-field guide-text" style="margin-top:14px; border:1px solid rgba(185,28,28,0.15); padding:12px 14px; min-height:80px; background:#FFF8F8;">¿Qué responde o reformula este hilo sobre la pregunta de investigación?</div>
+        </div>
+      </div>
+
+      <!-- Callout Para Clase 5 -->
+      <div class="clase5-callout" style="margin-top:40px;">
+        <div class="clase5-callout-icon">→</div>
+        <div class="clase5-callout-content">
+          <div class="clase5-callout-label">Para Clase 5</div>
+          <div class="clase5-callout-text">Con los patrones y el hilo rojo, estás listo para evolucionar la proto-persona al <strong>Persona validado</strong> y cerrar formalmente la pregunta de investigación.</div>
+        </div>
+      </div>
+
+    </div><!-- /board-section -->
+
+  </div><!-- /main -->
+
+  <div class="footer">
+    <div class="footer-left">Diplomatura UX/UI · FAD UNCuyo · Módulo 2</div>
+  </div>
+
+</div><!-- /tab3 -->
+
+
+<!-- ══════════════════════════════════════════════
+     TAB 4 — CIERRE DEL CASO (Clase 5)
+     ══════════════════════════════════════════════ -->
+<div id="tab4" class="tab-content">
+
+  <div class="header header-text-only">
+    <div class="header-text-col">
+      <div class="header-breadcrumb">
+        Clase 5
+      </div>
+      <h1>Cierre <br><span class="red">del caso</span></h1>
+      <p class="header-body">
+        Los hilos de cluster ya definieron los Jobs to be Done. Ahora comparás lo que suponías al principio con lo que el campo mostró — y cerrás respondiendo la pregunta que guió todo el proceso.
+      </p>
+      <div class="header-tagline">Del proto-persona al Persona. De la hipótesis a la evidencia.</div>
+    </div>
+  </div>
+
+  <div class="main">
+
+    <!-- ═══ OBJETIVO DE LA ETAPA ═══ -->
+    <div class="tab-objetivo">
+      <div class="tab-objetivo-label">¿Qué logramos en esta etapa?</div>
+      <div class="tab-objetivo-body">
+        Cerrás el caso. Comparás la hipótesis de usuario con lo que el campo mostró, definís el Persona validado y respondés la pregunta que guió todo el proceso desde Clase 1.
+      </div>
+      <div class="tab-objetivo-outputs">
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">01</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">Proto-persona → Persona</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">La evolución visible entre la hipótesis y lo que el campo confirmó o corrigió.</div>
+          </div>
+        </div>
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">02</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">Persona validado</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">Un perfil construido sobre evidencia real — no sobre suposiciones.</div>
+          </div>
+        </div>
+        <div class="tab-obj-output">
+          <div class="tab-obj-num">03</div>
+          <div class="tab-obj-text">
+            <div class="tab-obj-title">Cierre de la pregunta</div><div class="tab-obj-sep"></div>
+            <div class="tab-obj-desc">¿Se respondió? ¿Parcialmente? ¿Abrió nuevas preguntas? El insight que guía el diseño.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ SECCIÓN 01: DE PROTO-PERSONA A PERSONA ═══ -->
+    <div class="persona-section">
+      <div class="sec-head">
+        <div class="sec-num">01</div>
+        <div class="sec-title-block">
+          <div class="sec-title">De proto-persona a <span class="red">Persona</span></div>
+          <div class="sec-desc">Comparás lo que suponías al principio con lo que el campo mostró. Esto hace visible el proceso de validación.</div>
+        </div>
+        <div class="sec-line"></div>
+      </div>
+
+      <!-- Tabla comparativa proto-persona vs persona -->
+      <div class="persona-comp-table">
+        <div class="persona-comp-headers">
+          <div class="persona-comp-header-spacer"></div>
+          <div class="persona-comp-header persona-comp-header-antes">
+            <div class="persona-comp-tag tag-antes">ANTES</div>
+            <div class="persona-comp-header-title">Proto-persona (hipótesis)</div>
+            <div class="persona-comp-header-sub">Lo que suponías antes del campo</div>
+          </div>
+          <div class="persona-comp-header persona-comp-header-despues">
+            <div class="persona-comp-tag tag-despues">DESPUÉS</div>
+            <div class="persona-comp-header-title">Persona (evidencia)</div>
+            <div class="persona-comp-header-sub">Lo que el campo confirmó o corrigió</div>
+          </div>
+        </div>
+
+        <!-- Fila: Perfil básico -->
+        <div class="persona-comp-row">
+          <div class="persona-comp-row-label">
+            <div class="persona-comp-row-icon">👤</div>
+            <div class="persona-comp-row-title">Perfil básico</div>
+          </div>
+          <div class="persona-comp-cell persona-comp-cell-antes">
+            <div class="pf-field guide-text">Edad, ocupación y contexto que suponías</div>
+          </div>
+          <div class="persona-comp-cell persona-comp-cell-despues">
+            <div class="pf-field guide-text">Edad, ocupación y contexto que el campo mostró</div>
+          </div>
+        </div>
+
+        <!-- Fila: Motivaciones -->
+        <div class="persona-comp-row">
+          <div class="persona-comp-row-label">
+            <div class="persona-comp-row-icon">◎</div>
+            <div class="persona-comp-row-title">Motivaciones</div>
+          </div>
+          <div class="persona-comp-cell persona-comp-cell-antes">
+            <div class="pf-field guide-text">¿Qué creías que lo motivaba?</div>
+          </div>
+          <div class="persona-comp-cell persona-comp-cell-despues">
+            <div class="pf-field guide-text">¿Qué lo motiva realmente según el campo?</div>
+          </div>
+        </div>
+
+        <!-- Fila: Frustraciones -->
+        <div class="persona-comp-row">
+          <div class="persona-comp-row-label">
+            <div class="persona-comp-row-icon">✗</div>
+            <div class="persona-comp-row-title">Frustraciones</div>
+          </div>
+          <div class="persona-comp-cell persona-comp-cell-antes">
+            <div class="pf-field guide-text">¿Qué barreras o fricciones suponías?</div>
+          </div>
+          <div class="persona-comp-cell persona-comp-cell-despues">
+            <div class="pf-field guide-text">¿Qué fricciones reales encontraste en campo?</div>
+          </div>
+        </div>
+
+        <!-- Fila: Comportamientos -->
+        <div class="persona-comp-row">
+          <div class="persona-comp-row-label">
+            <div class="persona-comp-row-icon">→</div>
+            <div class="persona-comp-row-title">Comportamientos</div>
+          </div>
+          <div class="persona-comp-cell persona-comp-cell-antes">
+            <div class="pf-field guide-text">¿Qué comportamientos hipotizabas?</div>
+          </div>
+          <div class="persona-comp-cell persona-comp-cell-despues">
+            <div class="pf-field guide-text">¿Qué comportamientos observaste realmente?</div>
+          </div>
+        </div>
+
+        <!-- Fila: Lo que cambió -->
+        <div class="persona-comp-row persona-comp-row-delta">
+          <div class="persona-comp-row-label">
+            <div class="persona-comp-row-icon" style="color:var(--red);">↺</div>
+            <div class="persona-comp-row-title" style="color:var(--red);">Lo que cambió</div>
+          </div>
+          <div class="persona-comp-cell-full">
+            <div class="pf-field guide-text" style="border-color:rgba(185,28,28,0.15); background:#FFF8F8;">¿Qué de la proto-persona estaba mal o incompleto? ¿Qué corrigió el campo? Nombrar esto es mostrar el valor de la investigación.</div>
+          </div>
+        </div>
+
+      </div><!-- /persona-comp-table -->
+
+      <!-- Persona validado — síntesis final -->
+      <div class="persona-validado-card">
+        <div class="persona-validado-label">PERSONA VALIDADO · SÍNTESIS FINAL</div>
+        <div class="persona-card" style="margin-top:0;">
+
+          <!-- Fila superior: avatar + demografía + frase -->
+          <div class="persona-top">
+            <div class="persona-avatar-block">
+              <div class="avatar-circle">
+                <svg viewBox="0 0 40 40" fill="none">
+                  <circle cx="20" cy="14" r="8" stroke="#2A1F14" stroke-width="1.5"/>
+                  <path d="M6 36 C6 28 34 28 34 36" stroke="#2A1F14" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <div class="avatar-label">Nombre compuesto</div>
+              <div class="avatar-note">Un nombre que resume<br>el patrón del grupo</div>
+            </div>
+            <div class="persona-field-block">
+              <div class="pf-label">Datos confirmados</div>
+              <div class="proto-demo-strip">
+                <div class="proto-demo-item">
+                  <div class="proto-demo-key">Edad</div>
+                  <div class="proto-demo-val guide-text">Rango real — lo que el campo mostró</div>
+                </div>
+                <div class="proto-demo-item">
+                  <div class="proto-demo-key">Ocupación</div>
+                  <div class="proto-demo-val guide-text">Rol o actividad confirmado</div>
+                </div>
+                <div class="proto-demo-item">
+                  <div class="proto-demo-key">Ubicación</div>
+                  <div class="proto-demo-val guide-text">Ciudad / zona real</div>
+                </div>
+                <div class="proto-demo-item">
+                  <div class="proto-demo-key">Dispositivo</div>
+                  <div class="proto-demo-val guide-text">Cómo accede realmente</div>
+                </div>
+                <div class="proto-demo-item">
+                  <div class="proto-demo-key">Frecuencia</div>
+                  <div class="proto-demo-val guide-text">Regularidad observada</div>
+                </div>
+              </div>
+            </div>
+            <div class="persona-field-block">
+              <div class="pf-label">Frase que los representa</div>
+              <div class="pf-field guide-text" style="min-height:64px; font-size:14px;">Una sola oración en primera persona — surgida de las entrevistas, no inventada.</div>
+              <div class="pf-label" style="margin-top:14px;">Contexto</div>
+              <div class="pf-field guide-text">¿Qué tienen en común en su día a día? ¿Cómo acceden al servicio, en qué contexto aparece el problema?</div>
+            </div>
+          </div>
+
+          <!-- Fila media: motivaciones / frustraciones / comportamientos -->
+          <div class="persona-bottom">
+            <div class="pb-col">
+              <div class="pb-col-header">Motivaciones</div>
+              <div class="pb-col-sub">¿Qué quiere lograr? ¿Qué lo mueve?</div>
+              <div class="bullet-field"><div class="bullet-pin bp-gold"></div><div class="bullet-text guide-text">Objetivo principal — dicho o mostrado por el usuario</div></div>
+              <div class="bullet-field"><div class="bullet-pin bp-gold"></div><div class="bullet-text guide-text">Qué valora del servicio o la solución</div></div>
+              <div class="bullet-field"><div class="bullet-pin bp-gold"></div><div class="bullet-text guide-text">Resultado concreto que espera obtener</div></div>
+            </div>
+            <div class="pb-col">
+              <div class="pb-col-header">Frustraciones</div>
+              <div class="pb-col-sub">¿Qué le dificulta llegar a eso?</div>
+              <div class="bullet-field"><div class="bullet-pin bp-red"></div><div class="bullet-text guide-text">Principal barrera — observada o declarada</div></div>
+              <div class="bullet-field"><div class="bullet-pin bp-red"></div><div class="bullet-text guide-text">Lo que genera más fricción en el proceso</div></div>
+              <div class="bullet-field"><div class="bullet-pin bp-red"></div><div class="bullet-text guide-text">Falla concreta de las soluciones actuales</div></div>
+            </div>
+            <div class="pb-col">
+              <div class="pb-col-header">Comportamientos</div>
+              <div class="pb-col-sub">¿Qué hace hoy para resolver el problema?</div>
+              <div class="bullet-field"><div class="bullet-pin bp-sepia"></div><div class="bullet-text guide-text">Cómo resuelve el problema — lo que realmente hace</div></div>
+              <div class="bullet-field"><div class="bullet-pin bp-sepia"></div><div class="bullet-text guide-text">Workarounds o alternativas que usa</div></div>
+              <div class="bullet-field"><div class="bullet-pin bp-sepia"></div><div class="bullet-text guide-text">Frecuencia y contexto observado</div></div>
+            </div>
+          </div>
+
+          <!-- JTBD validado -->
+          <div class="persona-jtbd-hyp persona-jtbd-valid">
+            <div class="jtbd-hyp-label">
+              <span class="jtbd-hyp-tag jtbd-tag-valid">VALIDADO</span>
+              Job to be Done
+              <span class="jtbd-hyp-note">— confirmado por el campo</span>
+            </div>
+            <div class="jtbd-hyp-formula">
+              "Cuando <span class="jtbd-slot-field"><span class="jtbd-slot-placeholder guide-text">situación o contexto real — surgido de las entrevistas</span></span>,
+              quiero <span class="jtbd-slot-field"><span class="jtbd-slot-placeholder guide-text">necesidad de fondo confirmada</span></span>,
+              para poder <span class="jtbd-slot-field"><span class="jtbd-slot-placeholder guide-text">transformación o beneficio real</span></span>."
+            </div>
+            <div class="jtbd-hyp-note-bottom jtbd-valid-note-bottom">La fórmula "Cuando / quiero / para poder" es el formato Job Stories (Adams, Intercom 2013), una operacionalización práctica de la teoría Jobs to be Done (Christensen/Moesta).</div>
+          </div>
+
+          <!-- Delta: lo que el campo corrigió -->
+          <div class="persona-delta-block">
+            <div class="persona-delta-label">
+              <span class="persona-delta-tag">↺ DELTA</span>
+              Lo que el campo corrigió
+            </div>
+            <div class="persona-delta-cols">
+              <div class="persona-delta-col">
+                <div class="persona-delta-col-head persona-delta-confirmed">✓ Confirmado</div>
+                <div class="pf-field guide-text" style="border-color:#BBF7D0; background:#F0FDF4;">¿Qué hipótesis de la proto-persona resultaron correctas?</div>
+              </div>
+              <div class="persona-delta-col">
+                <div class="persona-delta-col-head persona-delta-changed">↺ Corregido o nuevo</div>
+                <div class="pf-field guide-text" style="border-color:rgba(185,28,28,0.2); background:#FFF8F8;">¿Qué estaba mal o incompleto? ¿Qué no te esperabas?</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div><!-- /persona-validado-card -->
+
+    </div><!-- /persona-section -->
+
+    <!-- DIVISOR -->
+    <div class="section-divider">
+      <div class="div-thread"></div>
+      <div class="div-ornament">
+        <div class="div-diamond-sm"></div><div class="div-diamond"></div><div class="div-diamond-sm"></div>
+      </div>
+      <div class="div-thread"></div>
+    </div>
+
+    <!-- ═══ SECCIÓN 02: ¿SE RESPONDIÓ LA PREGUNTA? ═══ -->
+    <div class="pregunta-section">
+      <div class="sec-head">
+        <div class="sec-num">02</div>
+        <div class="sec-title-block">
+          <div class="sec-title">¿Se respondió <span class="red">la pregunta</span>?</div>
+          <div class="sec-desc">No es una conclusión formal — es una reflexión sobre el proceso.</div>
+        </div>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="cierre-card">
+
+        <!-- Referencia a la pregunta de investigación -->
+        <div class="q-ref-block">
+          <div class="q-ref-label">Tu pregunta de investigación (de Clase 1)</div>
+          <div class="q-ref-slot">Copiá acá la pregunta que armaste en Clase 1 — la que guió todas tus entrevistas.</div>
+        </div>
+
+        <!-- Referencia al hilo universal -->
+        <div class="hilo-tipos-intro" style="margin-bottom:28px; margin-top:0;">
+          El <strong>hilo universal</strong> que identificaste en Clase 3–4 es el que trae la respuesta acá. Revisá qué escribiste en esa sección antes de completar este cierre.
+        </div>
+
+        <!-- Opciones de respuesta -->
+        <div class="cierre-respuestas">
+
+          <div class="cierre-respuesta cierre-resp-si">
+            <div class="cierre-resp-header">
+              <div class="cierre-resp-radio cierre-radio-si">✓</div>
+              <div class="cierre-resp-title">Sí, pudimos responderla</div>
+            </div>
+            <div class="cierre-resp-field-label">¿Qué aprendimos?</div>
+            <div class="pf-field guide-text" style="min-height:56px;">Describí qué entendemos ahora sobre el usuario y su problema que antes no sabíamos. Nombrá el aprendizaje concreto.</div>
+          </div>
+
+          <div class="cierre-respuesta cierre-resp-parcial">
+            <div class="cierre-resp-header">
+              <div class="cierre-resp-radio cierre-radio-parcial">~</div>
+              <div class="cierre-resp-title">Parcialmente</div>
+            </div>
+            <div class="cierre-resp-field-label">¿Qué faltó?</div>
+            <div class="pf-field guide-text" style="min-height:56px;">¿Qué aspecto de la pregunta no pudiste responder? ¿Qué haría falta — más entrevistas, otro perfil de usuario, diferente contexto?</div>
+          </div>
+
+          <div class="cierre-respuesta cierre-resp-nuevas">
+            <div class="cierre-resp-header">
+              <div class="cierre-resp-radio cierre-radio-nuevas">↺</div>
+              <div class="cierre-resp-title">Abrió nuevas preguntas</div>
+            </div>
+            <div class="cierre-resp-field-label">¿Qué seguiría investigando?</div>
+            <div class="pf-field guide-text" style="min-height:56px;">Nombra las preguntas que el campo dejó abiertas. No como fracaso — como señal de que llegaste a la profundidad del problema.</div>
+          </div>
+
+        </div><!-- /cierre-respuestas -->
+
+        <!-- Insight central -->
+        <div class="cierre-insight">
+          <div class="cierre-insight-label">El insight central que guía el diseño</div>
+          <div class="cierre-insight-sub">Una sola oración que sintetiza lo más importante de todo el proceso de investigación</div>
+          <div class="cierre-insight-field guide-text">Escribí la oración que resume lo que aprendiste — la que le mostrarías a alguien que nunca vio el proceso.</div>
+        </div>
+
+      </div><!-- /cierre-card -->
+
+    </div><!-- /pregunta-section -->
+
+  </div><!-- /main -->
+
+  <div class="footer">
+    <div class="footer-left">Diplomatura UX/UI · FAD UNCuyo · Módulo 2</div>
+  </div>
+
+</div><!-- /tab4 -->
+
+
+<script>
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+      window.scrollTo(0, 0);
+    });
+  });
+</script>
+
+</body>
+</html>
